@@ -1,0 +1,62 @@
+ body {
+            font-family: Arial, sans-serif;
+            margin: 10;
+            padding: 10;
+            background-color: burlywood;
+            color: #333;
+
+        }
+        header {
+            background-color: green;
+            color: #fff;
+            padding: 100px;
+            text-align: center;
+            background-image: url(images/web.jpg);
+    
+          
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        #about {
+            background-color:lab(20,30 13);
+           
+        }
+        #skills ul {
+         
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+              background-color:yellowgreen;
+        }
+        
+        #experience .job {
+            margin-bottom: 20px;
+        
+        }
+        #projects .project {
+            background-color:green
+            margin-bottom: 20px;
+          
+    }
